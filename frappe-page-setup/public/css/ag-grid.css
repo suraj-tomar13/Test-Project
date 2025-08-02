@@ -1,0 +1,79 @@
+/* Import ag-grid community styles */
+@import url('https://unpkg.com/ag-grid-community@31.0.0/styles/ag-grid.css');
+@import url('https://unpkg.com/ag-grid-community@31.0.0/styles/ag-theme-alpine.css');
+
+/* Custom styles for Frappe integration */
+.ag-theme-alpine {
+	--ag-font-family: inherit;
+	--ag-font-size: 13px;
+	--ag-header-background-color: #f8f9fa;
+	--ag-header-foreground-color: #495057;
+	--ag-border-color: #dee2e6;
+	--ag-row-hover-color: #f8f9fa;
+	--ag-selected-row-background-color: #e3f2fd;
+}
+
+/* Ensure proper height for grid container */
+.ag-root-wrapper {
+	height: 100%;
+}
+
+/* Custom styling for better Frappe integration */
+.reconcillation-container {
+	padding: 15px;
+	background: #fff;
+	border-radius: 6px;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.reconcillation-header {
+	margin-bottom: 15px;
+	padding-bottom: 10px;
+	border-bottom: 1px solid #eee;
+}
+
+.reconcillation-header h4 {
+	margin: 0;
+	color: #495057;
+	font-weight: 600;
+}
+
+.reconcillation-stats {
+	font-size: 12px;
+	color: #6c757d;
+	margin-top: 5px;
+}
+
+/* Loading spinner styles */
+.ag-grid-loading {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	height: 200px;
+	color: #6c757d;
+}
+
+.ag-grid-loading .fa-spinner {
+	margin-right: 8px;
+}
+
+/* Error message styles */
+.ag-grid-error {
+	padding: 20px;
+	text-align: center;
+	color: #dc3545;
+	background: #f8f9fa;
+	border: 1px solid #dee2e6;
+	border-radius: 4px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+	.ag-theme-alpine {
+		--ag-font-size: 12px;
+	}
+	
+	.reconcillation-container {
+		padding: 10px;
+	}
+}
